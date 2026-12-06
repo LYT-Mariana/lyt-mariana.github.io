@@ -21,8 +21,10 @@
             <button type="button" aria-label="Toggle color theme"><i id="theme-icon" class="fa-solid fa-sun" aria-hidden="true" title="toggle theme"></i></button>
           </li>
         </ul>
-        <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
-        <ul class="hidden-links hidden"></ul>
+        {% if site.data.navigation.main.size > 0 %}
+          <button class="greedy-nav__toggle" type="button"><span class="navicon"></span></button>
+          <ul class="hidden-links hidden"></ul>
+        {% endif %}
       </nav>
     </div>
   </div>

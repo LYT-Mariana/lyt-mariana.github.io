@@ -2,7 +2,7 @@ source 'https://rubygems.org'
 
 group :jekyll_plugins do
   gem 'jekyll', '~> 4.4.1'
-  gem 'jekyll-feed'
+  gem 'jekyll-feed', require: false # Enable in _config.yml when a feed is needed.
   gem 'jekyll-sitemap'
   gem 'jekyll-redirect-from'
   gem 'jekyll-gist'
